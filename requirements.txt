@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+tensorflow
+streamlit
+pyarrow
+joblib
+pyyaml
+pytest
